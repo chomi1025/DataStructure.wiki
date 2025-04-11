@@ -571,7 +571,7 @@ console.log(deepCopy); // [{ a: 99 }, { b: 2 }]
 ## 1️⃣ 함수 선언 방식
 ### 함수 선언문(Function Declaration)
 - function 키워드를 사용해 선언하는 방식
-- 호이스팅(hoistiong) 가능 (선언 전에 호출 가능)
+- 호이스팅(hoistiong) 발생 (선언 전에 호출 가능)
 
 ```js
 function sayHello(){
@@ -583,7 +583,7 @@ sayHello(); //Hello!
 
 ### 함수 표현식(Function Expression)
 - 함수를 변수에 저장하는 방식
-- 호이스팅(hoistiong) 불가능 (선언 전에 호출하면 에러 발생)
+- 호이스팅(hoistiong) 발생, TDZ 존재 (선언 전에 호출하면 에러 발생)
 
 ```js
 const sayHello = function(){
