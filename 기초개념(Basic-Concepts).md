@@ -574,11 +574,12 @@ console.log(deepCopy); // [{ a: 99 }, { b: 2 }]
 - 호이스팅(hoistiong) 발생 (선언 전에 호출 가능)
 
 ```js
-function sayHello(){
-  console.log("Hello")
-}
+// 호출이 선언보다 앞에 있어도 동작함
+console.log(sum(2, 3)); // 5 (정상 실행)
 
-sayHello(); //Hello!
+function sum(a, b) {
+  return a + b;
+}
 ```
 
 ### 함수 표현식(Function Expression)
